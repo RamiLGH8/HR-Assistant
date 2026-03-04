@@ -1,0 +1,28 @@
+# Environment variables (contains secrets!)
+.env
+
+# Python virtual environment
+hr/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# Node modules
+frontend/node_modules/
+frontend/.next/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

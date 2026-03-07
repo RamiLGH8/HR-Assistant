@@ -7,6 +7,7 @@ An AI-powered HR Policy Chatbot that answers employee questions using a **Retrie
 ## 📋 Table of Contents
 
 - [🧠 Overview](#overview)
+- [📸 Screenshots](#screenshots)
 - [🏗️ Architecture](#architecture)
 - [🛠️ Tech Stack](#tech-stack)
 - [📁 Project Structure](#project-structure)
@@ -31,6 +32,18 @@ HR Assistant provides employees with a conversational interface to query interna
 3. 📝 Build a context string and pass it along with conversation history to Llama 2 7B for answer generation.
 4. ⚡ Stream the response word-by-word back to the frontend.
 
+
+---
+
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/Screenshot%202026-03-07%20233602.png" alt="Screenshot 1" width="800"/>
+  <br/><br/>
+  <img src="screenshots/Screenshot%202026-03-07%20233614.png" alt="Screenshot 2" width="800"/>
+  <br/><br/>
+  <img src="screenshots/Screenshot%202026-03-07%20234005.png" alt="Screenshot 3" width="800"/>
+</p>
 
 ---
 
